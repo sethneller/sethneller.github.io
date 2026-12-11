@@ -16,8 +16,9 @@ My research primarily focuses on health economics, public economics, and demogra
 
 <h3 style="color:#bf5700;"> Working Papers </h3>
 
-<h4> <a href="https://sethneller.github.io/papers/Medicare_Mortality.pdf"> The Impact of Medicare on Mortality </a> </h4>
- <p style="font-size:70%;"> <i> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> </i> </p>
+<h4> <a href="https://sethneller.github.io/papers/Medicare_Mortality.pdf"> The Impact of Medicare on Mortality </a> <i> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> </h4>
+ <p style="font-size:70%;"> <i> R&R at the American Economic Review </i> </p>
+ 
 
 <details>
  <summary style="font-size:80%;"> Abstract </summary>
@@ -25,8 +26,7 @@ My research primarily focuses on health economics, public economics, and demogra
   </details>
 <br/>
 
-<h4> <a href="https://sethneller.github.io/papers/w35440.pdf"> Choice Between Public and Private Healthcare Systems: Evidence from Veterans </a> </h4>
- <p style="font-size:70%;"> <i> with <a href="https://www.marikacabral.com/">Marika Cabral</a> and <a href="https://haas.berkeley.edu/faculty/david-chan/">David Chan</a> </i> </p>
+<h4> <a href="https://sethneller.github.io/papers/w35440.pdf"> Choice Between Public and Private Healthcare Systems: Evidence from Veterans </a> <i> with <a href="https://www.marikacabral.com/">Marika Cabral</a> and <a href="https://haas.berkeley.edu/faculty/david-chan/">David Chan</a> </h4>
 
 <details>
  <summary style="font-size:80%;"> Abstract </summary>
@@ -35,8 +35,7 @@ My research primarily focuses on health economics, public economics, and demogra
   </details>
 <br/>
 
-<h4> <a href="https://sethneller.github.io/papers/BlackWhiteGap.pdf"> The Distinct Trajectories of Black and White Students with Identical Achievement </a> </h4>
- <p style="font-size:70%;"> <i> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> and <a href="https://anjalipverma.github.io/research/">Anjali Verma</a> </i> </p>
+<h4> <a href="https://sethneller.github.io/papers/BlackWhiteGap.pdf"> The Distinct Trajectories of Black and White Students with Identical Achievement </a> <i> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> and <a href="https://anjalipverma.github.io/research/">Anjali Verma</a> </i> </h4>
 
 <details>
  <summary style="font-size:80%;"> Abstract </summary>
@@ -45,9 +44,8 @@ My research primarily focuses on health economics, public economics, and demogra
   </details>
 <br/>
 
-<h4> <a href="https://sethneller.github.io/papers/Ashes_to_Ashes_Working_Paper.pdf"> Ashes to Ashes: The Lifelong Consequences of Early-Life Wildfire Exposure</a> </h4>
- <p style="font-size:70%;"> <i> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> </i> </p>
-
+<h4> <a href="https://sethneller.github.io/papers/Ashes_to_Ashes_Working_Paper.pdf"> Ashes to Ashes: The Lifelong Consequences of Early-Life Wildfire Exposure</a> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> </i> </h4>
+ 
 <details>
  <summary style="font-size:80%;"> Abstract </summary>
       <p align="justify" style="font-size:80%;"> This paper assesses the impact of in utero and early-childhood exposure to wildfire smoke on longevity as well as economic achievement, human capital accumulation, and disability in mid-to-late adulthood. To identify areas that were exposed to wildfire pollution, we leverage mid-20th century (1930-1969) California wildfires and smoke dispersion modeling. We then combine these wildfire pollution data with comprehensive, restricted-use administrative data from the Social Security Administration and Census Bureau.  These linked data allow us to measure childhood wildfire smoke exposure for four decades of birth cohorts and to observe a rich set of later-life outcomes. Using these data, we exploit plausibly exogenous variation in smoke exposure--which is a function of fire timing and size as well as wind direction and speed--to identify long-run effects. We find that moving from the 25th to 75th percentile of early-life wildfire smoke exposure results in 1.7 additional deaths before age 55 per 1,000 individuals, conditional on surviving past early childhood. Aggregating these effects across ages 30 to 80 translates to 46 life years lost per 1,000 persons. We further find that smoke exposure results in unfavorable changes to a wide range of later-life outcomes across economic achievement, educational attainment, and disability measures. From these results, we estimate that each child born in California during our sample period sustained, on average, approximately $22,000 of discounted damages in lost life expectancy and lost earnings due to wildfire smoke. These findings suggest that warming temperatures, which exacerbate the duration and intensity of wildfire seasons, are already meaningfully affecting the life cycles of exposed children through increased smoke exposure. </p>
@@ -56,9 +54,8 @@ My research primarily focuses on health economics, public economics, and demogra
 
 <h3 style="color:#bf5700;"> Published and Accepted Papers  </h3>
 
-<h4> <a href="https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.70069"> What Causes Geographic Variation in Drug Prescribing? Evidence from Physician Migration</a> </h4> 
-<p style="font-size:70%;"><i> with <a href="https://sites.google.com/view/davidbeheshti">David Beheshti</a> <br/>
-The RAND Journal of Economics (2026) </i> <br/>
+<h4> <a href="https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.70069"> What Causes Geographic Variation in Drug Prescribing? Evidence from Physician Migration</a> <i> with <a href="https://sites.google.com/view/davidbeheshti">David Beheshti</a> </h4> 
+<p style="font-size:70%;"> The RAND Journal of Economics (2026) </i> <br/>
 <i> <a href="https://sethneller.github.io/papers/beheshti_neller_physician_prescribing.pdf"> [Pre-publication version] </a> </i> </p>
 
 <details>
@@ -69,9 +66,8 @@ prescribing behavior before and after physician relocations, we find that movers
 <br/>
 
 
-<h4> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0165176525001958"> How Does Opioid Prevalence Affect Surgery Decisions?</a> </h4> 
-<p style="font-size:70%;"><i> with <a href="https://sites.google.com/view/davidbeheshti">David Beheshti</a> <br/> 
-Accepted at Economics Letters (2025) </i> <br/>
+<h4> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0165176525001958"> How Does Opioid Prevalence Affect Surgery Decisions?</a> with <a href="https://sites.google.com/view/davidbeheshti">David Beheshti</a> <br/> </h4> 
+<p style="font-size:70%;"><i> Economics Letters (2025) </i> <br/>
 <i> <a href="https://sethneller.github.io/papers/Opioid_and_Surgeries.pdf"> [Pre-publication version] </a> </i> </p>
 
 <details>
@@ -81,9 +77,8 @@ opioid exposure due to state policies that affected OxyContin’s marketing and 
 </details>
 <br/>
 
-<h4><a href="https://www.aeaweb.org/articles?id=10.1257/app.20200785">The Impact of Youth Medicaid Eligibility on Adult Incarceration</a> </h4>  
-<p style="font-size:70%;"><i> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> and <a href="https://samstripling.com/">Sam Stripling</a> <br/>
-American Economic Journal: Applied (2024) <br/>
+<h4><a href="https://www.aeaweb.org/articles?id=10.1257/app.20200785">The Impact of Youth Medicaid Eligibility on Adult Incarceration</a> with <a href="https://samuelarenberg.com/">Sam Arenberg</a> and <a href="https://samstripling.com/">Sam Stripling</a> </h4>  
+<p style="font-size:70%;"><i/>American Economic Journal: Applied (2024) <br/>
 <a href="https://sethneller.github.io/papers/Medicaid_and_incarceration.pdf"> [Pre-publication version] </a> </i> </p>
 
 <details>
